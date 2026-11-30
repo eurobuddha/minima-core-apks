@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-11-30 · **AtomiX 0.2.49** (code 249). A swap is not started when it cannot finish: the Ethereum wallet is checked for gas before anything is locked, and a buyer with no MINIMA is sent a little by the Minima faucet automatically so the maker can be told about the swap. The Minima dollar token is shown as MxUSD on every swap line. Signed with the Minima Family key.
+
 - 2026-11-27 · **Pandamonium Desktop 0.20.01** is available for Apple Silicon Macs, Windows x64 and Linux x64. The Node tab shows separate live incoming classic P2P and Keets connections.
 
 - 2026-11-25 · **PandaBear, BlackBear and Pandamonium 2.2.131** (Android version code 401). The bundled node retries peer discovery within minutes when a peer-list request returns empty.
