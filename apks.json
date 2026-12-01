@@ -228,14 +228,14 @@
     {
       "name": "AtomiX",
       "packageId": "com.eurobuddha.atomix",
-      "version": "0.2.55",
-      "versionCode": 255,
-      "description": "v0.2.55: $5 minimum to make a market and $1 minimum swap; makers that stop re-publishing leave the book; a sell is not started unless the wallet can send it now; a refused lock closes at once as not locked; sweep parts are independent, best price first, sell parts locking in parallel. v0.2.49: a swap is no longer started when it cannot finish. Before a swap starts AtomiX checks the Ethereum wallet for the gas it needs, and a buyer with no MINIMA (needed to tell the maker about the swap) is sent a little by the Minima faucet automatically, before anything is locked. The Minima dollar token is shown as MxUSD on every swap line. Swap USDT on Ethereum for MINIMA or MxUSD, trustlessly, peer to peer.",
+      "version": "0.2.57",
+      "versionCode": 257,
+      "description": "v0.2.57: a swap is answered even when the maker has just re-priced (a lock on the order replaced a moment ago is honoured for about 12 blocks, where it used to be ignored and refunded two hours later); prices are published as clean decimals; a sell the maker did not answer says so with its refund time instead of showing as locked; a market you withdraw stays withdrawn. Trustless atomic swaps between Minima (MINIMA / MxUSD) and Ethereum USDT.",
       "category": "Finance",
       "source": "PandaApps",
       "icon": "https://raw.githubusercontent.com/eurobuddha/minima-core-apks/main/icons/atomix.png",
-      "file": "https://github.com/eurobuddha/minima-core-android-atomix/releases/download/v0.2.55/AtomiX-0.2.55.apk",
-      "sha256": "668c0a2c41691066866aa80799a004aa535c2a9341d2108fd6d96daea65dee05",
+      "file": "https://github.com/eurobuddha/minima-core-android-atomix/releases/download/v0.2.57/AtomiX-0.2.57.apk",
+      "sha256": "f0b7e57c109e0bc8bdad040d468336656463e7224e5f665ca65c9bf326c15751",
       "repo": "https://github.com/eurobuddha/minima-core-android-atomix"
     },
     {
