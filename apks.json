@@ -763,14 +763,14 @@
     {
       "name": "Parlons Cloud Portal",
       "packageId": "com.eurobuddha.parlons.cloud",
-      "version": "0.2.106",
-      "versionCode": 306,
-      "description": "v0.2.106: Security release: the embedded Minima node no longer builds commands from parameter text and its RPC listens on 127.0.0.1 by default. Boards list every member who joined, not only those who posted, and members re-announce themselves after a board key change. Update the Cloud or Node host to 0.11.138 / 0.2.164 as well.",
+      "version": "0.2.107",
+      "versionCode": 307,
+      "description": "v0.2.107: busy boards open again - when a board's newest posts are too big for one message the app asks for fewer instead of failing with \"reply too large\". Boards list every member who joined, and members re-announce themselves after a board key change. Works with any Cloud or Node host.",
       "category": "Social",
       "source": "PandaApps",
       "icon": "https://raw.githubusercontent.com/eurobuddha/minima-core-apks/main/icons/parlons.png",
-      "file": "https://github.com/eurobuddha/maxima/releases/download/portal-v0.2.106/parlons-cloud-portal-0.2.106-release.apk",
-      "sha256": "3cf0bd425e5d2be95c3db32de7b2b6a927de4e1f4e5405f5104dc8826e89671c",
+      "file": "https://github.com/eurobuddha/maxima/releases/download/portal-v0.2.107/parlons-cloud-portal-0.2.107-release.apk",
+      "sha256": "8bd2c096e88754365591b1c8cb30d6245398c857d3ed32ac085d477dba44b612",
       "repo": "https://github.com/eurobuddha/maxima"
     },
     {
