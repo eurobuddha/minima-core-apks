@@ -7,14 +7,14 @@
     {
       "name": "minimaDocs (Mac)",
       "packageId": "com.eurobuddha.minimadocs.desktop.mac",
-      "version": "0.1.4",
-      "versionCode": 104,
+      "version": "0.1.6",
+      "versionCode": 106,
       "description": "Mac 0.1.4 opens every image in offline PhotoCraft, including older minimaDocs image projects: their layers are kept and the original is filed as a separate document on first save. Layers, selections, masks, adjustments, retouching, brushes and text; encrypted .pcraft projects; PNG, PSD and OpenRaster exports. Word, spreadsheets and Parlons contacts remain available. Signed and notarized for Apple Silicon, macOS 13+. 16 MiB file limit; PhotoCraft is early alpha. Android 0.3.6 edits the same .pcraft projects.",
       "category": "Desktop",
       "source": "Mac",
       "icon": "https://raw.githubusercontent.com/eurobuddha/minima-core-apks/main/icons/minimadocs.png",
-      "file": "https://github.com/eurobuddha/minimaDocs/releases/download/mac-v0.1.4/minimaDocs-0.1.4-mac-arm64.dmg",
-      "sha256": "40182f9a421a95340e1f2316f90e5484e9aa05c190bda30f8dc8be7d234fdf3b",
+      "file": "https://github.com/eurobuddha/minimaDocs/releases/download/mac-v0.1.6/minimaDocs-0.1.6-mac-arm64.dmg",
+      "sha256": "df95dbadd30bc95d50038f2943ca87e3d88ade82d2534363d7bb39bab5b6273e",
       "repo": "https://github.com/eurobuddha/minimaDocs"
     },
     {
