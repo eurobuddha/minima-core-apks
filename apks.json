@@ -648,14 +648,14 @@
     {
       "name": "The Salon",
       "packageId": "com.eurobuddha.salon",
-      "version": "0.11.48",
-      "versionCode": 1148,
+      "version": "0.11.49",
+      "versionCode": 1149,
       "description": "v0.11.41: Adds Keets profile/media hosting, correct node-data token lookup, publication confirmation, image zoom and gallery scrolling. Includes NFT metadata/edition-image fixes and retryable identity lookup.",
       "category": "Social",
       "source": "PandaApps",
       "icon": "https://raw.githubusercontent.com/eurobuddha/minima-core-apks/main/icons/salon.png",
-      "file": "https://github.com/eurobuddha/minima-core-android-salon/releases/download/v0.11.48/salon-0.11.48.apk",
-      "sha256": "aacf718abed609f73103e31c43c21c9a719047e275488a0e0347efd93eb90729",
+      "file": "https://github.com/eurobuddha/minima-core-android-salon/releases/download/v0.11.49/salon-0.11.49.apk",
+      "sha256": "58eebba9ff23c4f5a63e9d1b97e7ddb482c4043483ad27900202d7b4703ae810",
       "repo": "https://github.com/eurobuddha/minima-core-android-salon"
     },
     {
