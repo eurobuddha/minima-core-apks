@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-03 · **Pandamonium Desktop 0.20.57** for Mac, Windows and Linux adds Atelier and The Salon as two miniMall apps.
+
 - 2026-12-03 · **Pandamonium Desktop 0.20.46** for Mac, Windows and Linux improves NFTwallet mint recovery and prevents duplicate collection creation after a lost node response.
 
 - 2026-12-03 · **Pandamonium Desktop 0.20.45** for Mac, Windows and Linux now show the quoted MxUSD per MINIMA in Basic Pools, truncated to four significant digits.
