@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-03 · **Dexicon 0.3.94 and Pandamonium Android 2.2.146** now show the quoted MxUSD per MINIMA in Basic Pools, truncated to four significant digits.
+
 - 2026-12-03 · **Pandamonium Android 2.2.145** (code 415) brings standalone Dexicon 0.3.92’s Basic and Advanced views to the Dexicon tab.
 
 - 2026-11-30 · **AtomiX 0.2.49** (code 249). A swap is not started when it cannot finish: the Ethereum wallet is checked for gas before anything is locked, and a buyer with no MINIMA is sent a little by the Minima faucet automatically so the maker can be told about the swap. The Minima dollar token is shown as MxUSD on every swap line. Signed with the Minima Family key.
