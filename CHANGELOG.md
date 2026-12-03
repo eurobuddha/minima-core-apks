@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-03 · **Pandamonium Desktop 0.20.45** for Mac, Windows and Linux now show the quoted MxUSD per MINIMA in Basic Pools, truncated to four significant digits.
+
 - 2026-12-03 · **Dexicon 0.3.94 and Pandamonium Android 2.2.146** now show the quoted MxUSD per MINIMA in Basic Pools, truncated to four significant digits.
 
 - 2026-12-03 · **Pandamonium Android 2.2.145** (code 415) brings standalone Dexicon 0.3.92’s Basic and Advanced views to the Dexicon tab.
