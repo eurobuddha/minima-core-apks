@@ -1,5 +1,9 @@
 # Changelog
 
+- 2026-12-08 · **AtomiX 0.2.75** starts every part of a sweep at once as its own swap and admits Ethereum gas in one step.
+
+- 2026-12-08 · **Pandamonium Android 2.2.149** carries Dexicon 0.3.99 with the AtomiX 0.2.75 sweep and gas fixes.
+
 - 2026-12-08 · **Dexicon 0.3.99** fixes Basic Pools getting stuck on re-pricing and carries the AtomiX 0.2.75 sweep fix.
 
 - 2026-12-03 · **Dexicon 0.3.95** adds verified in-app APK updates in Basic and Advanced views.
