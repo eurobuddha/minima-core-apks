@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-08 · **Dexicon 0.3.99** fixes Basic Pools getting stuck on re-pricing and carries the AtomiX 0.2.75 sweep fix.
+
 - 2026-12-03 · **Dexicon 0.3.95** adds verified in-app APK updates in Basic and Advanced views.
 
 - 2026-12-03 · **Pandamonium Desktop 0.20.57** for Mac, Windows and Linux adds Atelier and The Salon as two miniMall apps.
