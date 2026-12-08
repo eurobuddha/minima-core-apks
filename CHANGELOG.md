@@ -1,5 +1,9 @@
 # Changelog
 
+- 2026-12-08 · **minimaCore Desktop 0.18.389** for Mac, Windows and Linux bundles Parlons Node 0.2.171 (Cloud Help, quoted replies) and starts every AtomiX sweep part at once.
+
+- 2026-12-08 · **Pandamonium Desktop 0.20.69** for Mac, Windows and Linux bundles the chat-only Parlons Node 0.2.170 with quoted replies and starts every AtomiX sweep part at once.
+
 - 2026-12-08 · **AtomiX 0.2.75** starts every part of a sweep at once as its own swap and admits Ethereum gas in one step.
 
 - 2026-12-08 · **Pandamonium Android 2.2.149** carries Dexicon 0.3.99 with the AtomiX 0.2.75 sweep and gas fixes.
