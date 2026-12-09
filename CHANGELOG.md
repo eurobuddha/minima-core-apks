@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-09 · **Pandamonium Android 2.2.151** carries Dexicon 0.4.1: Private deals no longer stays blank when no providers are online.
+
 - 2026-12-09 · **Dexicon 0.4.1** fixes Trading Account pool swaps refused as too large for the node link (at most 2 pools, size checked before signing) and the blank Private deals page.
 
 - 2026-12-09 · **PandaPools 0.10.30** fixes Trading Account pool swaps refused as too large for the node link.
