@@ -22,6 +22,7 @@ matching check.py's `convention` check.
 """
 import json
 import hashlib
+import os
 import re
 import sys
 
@@ -132,12 +133,13 @@ if real_name is not None and real_name.split('+')[0] != version:
 
 # Surgical replacement: each needle is the full JSON-encoded "key": value pair of
 # THIS row, so identical values on other rows can never be touched by accident.
-for key, old_val, new_val in [
-    ('version', row['version'], version),
-    ('versionCode', row['versionCode'], new_code),
-    ('file', old_url, new_url),
-    ('sha256', row.get('sha256', ''), new_sha),
-]:
+# size: the in-app updaters refuse a download whose length differs, and this script once left it
+# stale (Pandamonium 2.2.144-2.2.149 kept 2.2.143's size). It must come before 'file', whose old URL anchors it.
+pairs = [('version', row['version'], version), ('versionCode', row['versionCode'], new_code)]
+if 'size' in row:
+    pairs.append(('size', row['size'], os.path.getsize(local)))
+pairs += [('file', old_url, new_url), ('sha256', row.get('sha256', ''), new_sha)]
+for key, old_val, new_val in pairs:
     needle = f'"{key}": {json.dumps(old_val)}'
     repl = f'"{key}": {json.dumps(new_val)}'
     n = src.count(needle)
