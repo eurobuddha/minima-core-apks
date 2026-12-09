@@ -255,6 +255,10 @@ def main():
                 fail("sha", f"no sha256 in the catalog for {filename} — a verifiable binary must carry one")
             elif want != actual:
                 fail("sha", f"catalog {want[:16]}… != file {actual[:16]}…")
+            # The in-app updaters refuse a download whose length differs from the row's size,
+            # so a stale size blocks every update (Pandamonium 2.2.143-2.2.149 kept 2.2.143's).
+            if "size" in a and a["size"] != os.path.getsize(local):
+                fail("size", f"catalog {a['size']} != file {os.path.getsize(local)}")
 
             if is_apk:
                 real_package = apk_package(local)
