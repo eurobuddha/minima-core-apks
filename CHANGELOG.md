@@ -1,5 +1,9 @@
 # Changelog
 
+- 2026-12-09 · **Dexicon 0.4.1** fixes Trading Account pool swaps refused as too large for the node link (at most 2 pools, size checked before signing) and the blank Private deals page.
+
+- 2026-12-09 · **PandaPools 0.10.30** fixes Trading Account pool swaps refused as too large for the node link.
+
 - 2026-12-08 · **minimaCore Desktop 0.18.389** for Mac, Windows and Linux bundles Parlons Node 0.2.171 (Cloud Help, quoted replies) and starts every AtomiX sweep part at once.
 
 - 2026-12-08 · **Pandamonium Desktop 0.20.69** for Mac, Windows and Linux bundles the chat-only Parlons Node 0.2.170 with quoted replies and starts every AtomiX sweep part at once.
