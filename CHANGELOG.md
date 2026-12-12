@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-12 · **Dexicon 0.4.3 and Pandamonium Android 2.2.153** fix pool quote, gas reservation and Ethereum fee checks on Android 9 through 12 while preserving overflow checks.
+
 - 2026-12-11 · **Dexicon 0.4.2 and Pandamonium Android 2.2.152** send the maker a signed HTLC v1.3 notice when an OTC buy is confirmed or retried. A retry uses the existing funded swap.
 
 - 2026-12-09 · **Pandamonium Android 2.2.151** carries Dexicon 0.4.1: Private deals no longer stays blank when no providers are online.
