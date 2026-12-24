@@ -10,14 +10,14 @@
       "source": "Pickle Digital",
       "packageId": "ltd.pickledigital.pandaminima",
       "highlight": "Start here",
-      "version": "2.2.238-PandaMinima",
-      "versionCode": 508,
-      "file": "https://github.com/eurobuddha/minima-core-android/releases/download/v2.2.238-PandaMinima/PandaMinima-2.2.238.apk",
-      "sha256": "651a7a6650917441e01ea285fa37b2d6ad971b27c2ec33bfdf6a3e70e2d9c092",
-      "size": 140044624,
+      "version": "2.2.240-PandaMinima",
+      "versionCode": 510,
+      "file": "https://github.com/eurobuddha/minima-core-android/releases/download/v2.2.240-PandaMinima/PandaMinima-2.2.240.apk",
+      "sha256": "1ddf02680bba31d0b02e184214b1570c2d506e7ddad65a1471e74fc4b3857d55",
+      "size": 140046368,
       "repo": "https://github.com/eurobuddha/minima-core-android",
       "icon": "https://raw.githubusercontent.com/eurobuddha/minima-core-apks/main/icons/minimacore-ui.png",
-      "description": "The one-app Minima node: wallet (Minima and ETH), chat, Mail, Dexicon, KeyUses and every integrated app, signed with the new family key. It installs beside PandaBear, BlackBear and Pandamonium and never updates them; never run it on the same recovery phrase as another running node. Setup asks which wallet you have (new, Classic 64 keys or Block 32 keys) and can move a classic wallet to block-based keys. v2.2.238: History can backfill older transactions from the block.minima.global explorer, and Mail can fetch older mail and reply with the quoted original."
+      "description": "The one-app Minima node: wallet (Minima and ETH), chat, Mail, Dexicon, KeyUses and every integrated app, signed with the new family key. It installs beside PandaBear, BlackBear and Pandamonium and never updates them; never run it on the same recovery phrase as another running node. Setup asks which wallet you have (new, Classic 64 keys or Block 32 keys) and can move a classic wallet to block-based keys. v2.2.240: moving to block-based keys always shows \"Keep my current phrase\"; when it cannot be kept it is greyed out with the reason under it. v2.2.238: History can backfill older transactions from the block.minima.global explorer, and Mail can fetch older mail and reply with the quoted original."
     },
     {
       "name": "minimaDocs (Mac)",
