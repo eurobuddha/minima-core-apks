@@ -56,6 +56,18 @@ CACHE = os.path.expanduser("~/.cache/minima-core-apks-check")
 
 FAMILY_KEY_CN = "CN=eurobuddha, OU=Minima Family"
 FAMILY_CERT_SHA256 = "eca1383c9d27683a281fbe6355356267877dc2dd14d963d7cc289ca0700e517f"
+# The old family key above is LOST (Dec 2026): its apps can never be updated. Apps rebuilt after it, under NEW package
+# names, are signed with the new family key (Pickle Digital, ~/keys/family-release.jks). A package listed here must carry
+# the new key and nothing else; every other family row stays pinned to the old one.
+NEW_FAMILY_CERT_SHA256 = "b6ca2637dce3ddddc3a315bec7c21d5cf101a70b18fffc098504d27afa4dc69e"
+NEW_KEY_PACKAGES = {
+    "ltd.pickledigital.pandaminima",   # PandaMinima 2.2.238+
+    "ltd.pickledigital.pandaapps",     # PandaApps store 0.5.1+
+    "ltd.pickledigital.pandaget",      # PandaGet 0.5.1+ (built, not listed)
+    "ltd.pickledigital.parlons",       # Parlons! 0.7.1+
+    "ltd.pickledigital.parlons.cloud", # Parlons Cloud Portal 0.3.1+
+    "ltd.pickledigital.minimadocs",    # minimaDocs 0.4.1+
+}
 # Official Core 1.7, verified from upstream commit 70cffca465749329924d0e63f654be91aab097a2.
 OFFICIAL_CORE_CERT_SHA256 = "b5d07fce1b381237aa3075941cceab7359c377ca0fe50a7d14dff47b321368b4"
 
@@ -68,6 +80,9 @@ CONVENTION_EXEMPT = {
     "com.eurobuddha.terminal",     # Minima Terminal
     "com.eurobuddha.minimablock",  # BlackBear uses the core monotonic counter
     "com.eurobuddha.pandamonium", # Pandamonium uses the same core counter
+    "ltd.pickledigital.pandaminima", # PandaMinima: the same core counter
+    "ltd.pickledigital.parlons",     # Parlons! 0.7.1 = 801: counter continued past the old app's 766
+    "ltd.pickledigital.parlons.cloud", # Portal 0.3.1 = 401: counter continued past the old app's 310
 }
 
 # Preserve the counters of these exact previously published artifacts until their
@@ -283,7 +298,7 @@ def main():
                         fail("signer", "official Core signature is invalid or not the trusted Minima Global certificate")
                 elif pkg not in SIGNER_EXEMPT:
                     signer = apk_signer(local, certificate_digest=True)
-                    if signer != FAMILY_CERT_SHA256:
+                    if signer != (NEW_FAMILY_CERT_SHA256 if pkg in NEW_KEY_PACKAGES else FAMILY_CERT_SHA256):
                         fail("signer", "APK signature is invalid or not the trusted Minima Family certificate")
 
         if is_apk and pkg not in CONVENTION_EXEMPT and a.get("sha256", "").lower() not in HISTORICAL_COUNTER_SHA256:
